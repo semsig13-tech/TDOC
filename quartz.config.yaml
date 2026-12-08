@@ -285,9 +285,9 @@ plugins:
     enabled: true
   # Уведомление о сервисных работах.
   - source: github:semsig13-tech/quartz-maintenance-banner
-    enabled: true
+    enabled: false
     options:
-      enabled: true
+      enabled: false
       title: "Плановые сервисные работы"
       message: "В указанный период портал может быть временно недоступен."
       start: "2026-12-10T22:00:00+03:00"
