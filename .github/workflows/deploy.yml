@@ -46,6 +46,8 @@ jobs:
         run: npx quartz plugin install --latest quartz-maintenance-banner
       - name: Build Quartz
         run: npx quartz build
+      - name: Inject AI chat widget
+        run: python3 rag/inject_widget.py public rag/widget-snippet.html
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
