@@ -1,0 +1,1 @@
+// Component-only plugin entry point. The component is loaded from ./components.\nexport {};\n

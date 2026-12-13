@@ -1,0 +1,46 @@
+{
+  "name": "tdoc-maintenance-banner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./components": "./dist/components/index.js",
+    "./package.json": "./package.json"
+  },
+  "quartz": {
+    "name": "maintenance-banner",
+    "displayName": "Maintenance Banner",
+    "description": "Configurable service maintenance notice for TDOC",
+    "category": "component",
+    "version": "1.0.0",
+    "quartzVersion": ">=5.0.0",
+    "defaultOrder": 1,
+    "defaultEnabled": true,
+    "defaultOptions": {
+      "enabled": false,
+      "title": "Плановые сервисные работы",
+      "message": "В указанный период портал может быть временно недоступен.",
+      "timeZone": "Europe/Moscow"
+    },
+    "components": {
+      "MaintenanceBanner": {
+        "displayName": "Maintenance Banner",
+        "defaultPosition": "header",
+        "defaultPriority": 1
+      }
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "title": { "type": "string" },
+        "message": { "type": "string" },
+        "start": { "type": "string" },
+        "end": { "type": "string" },
+        "timeZone": { "type": "string" }
+      }
+    }
+  }
+}
