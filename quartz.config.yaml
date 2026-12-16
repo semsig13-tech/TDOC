@@ -296,6 +296,17 @@ plugins:
     layout:
       position: header
       priority: 1
+  # Чат-ассистент Yandex AI Studio с внешней пользовательской конфигурацией.
+  - source: github:semsig13-tech/quartz-ai-chat-widget#main
+    enabled: true
+    options:
+      mode: custom
+      customConfigUrl: "/TDOC/static/ai-chat-widget-config.js"
+      excludeSlugs: ["404"]
+    layout:
+      position: header
+      priority: 2
+
 layout:
   groups:
     toolbar:
