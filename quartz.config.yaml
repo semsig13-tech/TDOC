@@ -285,7 +285,7 @@ plugins:
     enabled: true
   # Уведомление о сервисных работах.
   - source: github:semsig13-tech/quartz-maintenance-banner
-    enabled: false
+    enabled: true
     options:
       enabled: true
       title: "Плановые сервисные работы"
