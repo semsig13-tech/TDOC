@@ -291,14 +291,14 @@ plugins:
       title: "Плановые сервисные работы"
       message: "В указанный период портал может быть временно недоступен."
       start: "2026-12-17T10:00:00+03:00"
-      end: "2026-12-11T12:00:00+03:00"
+      end: "2026-12-17T12:00:00+03:00"
       timeZone: "МСК"
     layout:
       position: header
       priority: 1
   # Чат-ассистент Yandex AI Studio с внешней пользовательской конфигурацией.
   - source: github:semsig13-tech/quartz-ai-chat-widget#main
-    enabled: true
+    enabled: false
     options:
       mode: custom
       customConfigUrl: "/TDOC/static/ai-chat-widget-config.js"
