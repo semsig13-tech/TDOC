@@ -2,7 +2,7 @@
 configuration:
   pageTitle: TDOC
   pageTitleSuffix: ""
-  enableSPA: true
+  enableSPA: false
   enablePopovers: true
   analytics:
     provider: plausible
@@ -69,6 +69,22 @@ plugins:
   - source: "@quartz-community/github-flavored-markdown"
     enabled: true
     order: 40
+  # TDOC Export — перенос проверенной конфигурации из TDOC-copy.
+  - source: github:semsig13-tech/quartz-export#main
+    enabled: true
+    order: 95
+    options:
+      manifestPath: static/tdoc-export-index.json
+      iconPath: static/tdoc-export.svg
+      toolbarSelector: ".search, .darkmode, .readermode"
+      explorerSelector: ".explorer"
+      buttonLabel: "Экспорт"
+      customCss: static/export.css
+      themeXml: themes/export-theme.xml
+      headerImagePath: static/header-image.png
+      includeDrafts: false
+      enableDocxExport: true
+      enablePdfExport: true
   - source: "@quartz-community/table-of-contents"
     enabled: true
     order: 100
@@ -298,10 +314,10 @@ plugins:
       priority: 1
   # Чат-ассистент Yandex AI Studio с внешней пользовательской конфигурацией.
   - source: github:semsig13-tech/quartz-ai-chat-widget#main
-    enabled: false
+    enabled: true
     options:
       mode: custom
-      customConfigUrl: "/TDOC/static/ai-chat-widget-config.js"
+      customConfigUrl: "https://cdn.jsdelivr.net/gh/semsig13-tech/quartz-ai-chat-widget@main/config/ai-chat-widget-config.js"
       excludeSlugs: ["404"]
     layout:
       position: header
